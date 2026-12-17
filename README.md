@@ -21,7 +21,7 @@ Through academic projects, exploratory data analysis, dashboard development, and
 - **Data Analysis:** Pandas, NumPy, Exploratory Data Analysis (EDA), Data Cleaning
 - **Data Visualization:** Matplotlib, Seaborn
 - **Business Intelligence:** Power BI, Tableau
-- **Databases:** SQL — currently learning
+- **Databases:** PostgreSQL, SQL (joins, CTEs, window functions)
 - **Statistics:** Descriptive Statistics, Hypothesis Testing, ANOVA, Chi-Square Tests, Regression Analysis
 - **Other Tools:** Microsoft Excel, Git, GitHub
 
@@ -101,8 +101,13 @@ Linear Regression outperformed the tuned Random Forest on this synthetic dataset
 - Practised exploratory data analysis, feature engineering, data visualization, regression, clustering, and classification.
 - Used appropriate evaluation metrics to assess machine learning models.
 
-🔗 [Explore the Data Analysis & Machine Learning Repository](https://github.com/asiyashibili/Data-Analysis-and-Machine-Learning)
-
+🔗 [Explore the Data Analysis & Machine Learning Repository](https://github.com/asiyashibili/Data-Analysis-and-Machine-Learning) 
+### 7. E-commerce Retention & Revenue Analysis
+**Tools:** PostgreSQL
+- Analyzed a fictional e-commerce dataset with SQL joins, CTEs, and window functions.
+- Calculated monthly revenue, average order value, month-over-month change, product performance, time to second purchase, and next-month buyer retention.
+- Defined revenue treatment for cancelled and refunded orders and documented the limits of the sample data.
+🔗 [Explore the PostgreSQL Project](https://github.com/asiyashibili/Data-Analytics-Portfolio/tree/main/ecommerce-retention)
 ---
 
 ## Education
