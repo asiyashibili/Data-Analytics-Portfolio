@@ -36,5 +36,5 @@ Run the queries and capture a few actual outputs before adding numeric findings 
 ## Data and limitations
 This is fictional, intentionally small data for demonstrating SQL. It covers four months, has a few repeat customers, and is not representative of real commerce behavior. The 90-day inactivity list is based on the latest completed order in this sample; it is not a production cohort model. There are no discounts, taxes, shipping charges, returns detail, or currency conversion. Do not present the sample's findings as business facts.
 
-## Resume bullet (edit after reviewing query output)
+## Resume bullet 
 Built a PostgreSQL e-commerce analysis using CTEs and window functions to measure monthly revenue and AOV, product performance, time to second purchase, and next-month buyer retention; documented metric logic and data limitations.
