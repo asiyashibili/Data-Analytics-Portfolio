@@ -6,8 +6,8 @@ A compact portfolio project for exploring online-store revenue, repeat purchases
 - Relational joins across customers, orders, and order items
 - Revenue and average order value calculations at order level
 - CTEs, conditional aggregation, ROW_NUMBER(), LAG(), and date arithmetic
-- A next-calendar-month retention definition and an inactivity view
-- Business interpretation with explicit data limitations
+- A next-calendar-month retention definition and an inactivity analysis
+- Metric definitions and data limitations
 
 ## Files
 - 01_setup_and_sample_data.sql — creates the ecommerce_retention schema, three tables, and fictional sample rows. Safe to rerun for these fixed IDs because inserts use ON CONFLICT DO NOTHING.
@@ -29,6 +29,25 @@ The project schema is isolated as ecommerce_retention. The setup script does not
 - Days to second purchase: calendar-day difference between a customer's first and second completed orders.
 - Inactive customer: no completed order in the 90 days ending on the latest completed order date in this sample. For real reporting, replace the sample's max date with an agreed reporting date and account for data freshness.
 - Observed lifetime revenue: revenue in the sample period, not a prediction of future customer value.
+
+## Results on the sample data
+
+The queries return 31 completed orders across four months. Revenue values use the sample's unassigned currency units.
+
+| Month | Completed orders | Revenue | Average order value | Revenue change vs. prior month |
+|---|---:|---:|---:|---:|
+| Sep 2025 | 6 | 289.00 | 48.17 | — |
+| Oct 2025 | 8 | 308.00 | 38.50 | +6.6% |
+| Nov 2025 | 8 | 248.00 | 31.00 | -19.5% |
+| Dec 2025 | 9 | 289.00 | 32.11 | +16.5% |
+
+| Buyer cohort | Buyers | Returned next month | Next-month retention |
+|---|---:|---:|---:|
+| Sep 2025 | 6 | 4 | 66.7% |
+| Oct 2025 | 8 | 4 | 50.0% |
+| Nov 2025 | 8 | 5 | 62.5% |
+
+Home was the highest-revenue category at 438.00 across 11 completed orders. The 12 repeat buyers made their second completed purchase an average of 41.3 days after the first (range: 28–69 days).
 
 ## Data and limitations
 The dataset is fictional, intentionally small, and covers four months. Its results illustrate the analysis logic rather than real-world commerce behavior. The inactivity metric uses the latest completed order date in the sample as its reference date. Discounts, taxes, shipping, detailed returns, and currency conversion are not modeled.
