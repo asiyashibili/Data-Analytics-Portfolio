@@ -30,11 +30,5 @@ The project schema is isolated as ecommerce_retention. The setup script does not
 - Inactive customer: no completed order in the 90 days ending on the latest completed order date in this sample. For real reporting, replace the sample's max date with an agreed reporting date and account for data freshness.
 - Observed lifetime revenue: revenue in the sample period, not a prediction of future customer value.
 
-## How to present the result
-Run the queries and capture a few actual outputs before adding numeric findings to your resume. In an interview, explain why revenue is calculated at the order-item grain, why cancelled orders are excluded, and why the latest cohort is left out of next-month retention. Then offer one action based on what the results show, such as testing a follow-up offer for first-time buyers who do not return.
-
 ## Data and limitations
-This is fictional, intentionally small data for demonstrating SQL. It covers four months, has a few repeat customers, and is not representative of real commerce behavior. The 90-day inactivity list is based on the latest completed order in this sample; it is not a production cohort model. There are no discounts, taxes, shipping charges, returns detail, or currency conversion. Do not present the sample's findings as business facts.
-
-## Resume bullet 
-Built a PostgreSQL e-commerce analysis using CTEs and window functions to measure monthly revenue and AOV, product performance, time to second purchase, and next-month buyer retention; documented metric logic and data limitations.
+The dataset is fictional, intentionally small, and covers four months. Its results illustrate the analysis logic rather than real-world commerce behavior. The inactivity metric uses the latest completed order date in the sample as its reference date. Discounts, taxes, shipping, detailed returns, and currency conversion are not modeled.
