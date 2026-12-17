@@ -24,9 +24,9 @@ I’m a Statistics graduate from the University of Kerala working toward data an
 
 - Created a relational project with fictional customer, order, and order-item data.
 - Wrote queries for monthly revenue and average order value, month-over-month change, product performance, days to second purchase, and next-month buyer retention.
-- Documented metric definitions, including how cancelled and refunded orders are handled.
+- On the four-month sample, revenue peaked at 308 in October; next-month retention ranged from 50.0% to 66.7%, and repeat buyers made their second purchase after an average of 41.3 days. Values are from fictional sample data.
 
-🔗 [Explore the PostgreSQL project](https://github.com/asiyashibili/Data-Analytics-Portfolio/tree/main/ecommerce-retention)
+🔗 [Explore the PostgreSQL project and results](https://github.com/asiyashibili/Data-Analytics-Portfolio/tree/main/ecommerce-retention)
 
 ### 2. Retail Sales — Exploratory Data Analysis
 **Tools:** Python, Pandas, Matplotlib, Seaborn
